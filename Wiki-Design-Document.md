@@ -17,8 +17,9 @@ Nick Tasks:
 6.	Make level
 
 John Tasks:
-1.	Create github organization -> Add Nick
-2.	Create github issue template
-3.	Create github project
-4.	Create unity Project
-5.	Write initial set up documentation
+1.	~~Add Nick as Project Collaborator~~ (amended 2/9/2020)
+2.	~~Create github issue template~~
+3.	~~Create github project~~
+4.	~~Create unity Project~~
+5.	~~Write initial set up documentation~~
+
